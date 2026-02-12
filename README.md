@@ -18,17 +18,6 @@ If you are developing a production application, we recommend using TypeScript wi
 
 run => npm run dev
 
-# how to work
-This project includes a list of countries with the ability to search by name and filter by region, as well as sort countries by population in both descending and ascending order.
-It also has the ability to add and remove a country from the list of favorites. The information displayed for each country includes the flag, name, region name along with its population, and also whether the country is on the list of favorites or not.
-
-#api
-All countries:
-https://restcountries.com/v3.1/all?fields=name,flags,region,population,flag
-Search by name:
-https://restcountries.com/v3.1/name/{name}
-Filter by region:
-https://restcountries.com/v3.1/region/{region}
 
  
  
